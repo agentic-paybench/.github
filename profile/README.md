@@ -12,3 +12,5 @@ Research artefacts for **measuring agent-to-agent payment rails**: a pre-registe
 **Rails covered by the methodology:** x402, AP2, the Machine Payments Protocol (the Stripe and Tempo HTTP 402 protocol, on more than one settlement rail), and Lightning-based rails, measured on test networks and first-party traffic.
 
 Research context, writing, and contact: [everydayai.link](https://everydayai.link/), mblake@everydayai.link.
+
+Everyday AI Limited, registered in England and Wales, company number 15024600.
